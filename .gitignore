@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Dataset (too large for git — download from Kaggle)
+dataset/
+
+# Credentials
+kaggle.json
+
+# Trained model artifacts (large binary files)
+best_model.keras
+checkpoints/
+saved_model/
+tflite/model.tflite
+tfjs_model/
+
+# Generated figures (reproducible from notebook)
+figures/
+!figures/.gitkeep
+
+# Temporary / editor files
+*.txt
+*.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
