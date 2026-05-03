@@ -1,0 +1,16 @@
+tensorflow==2.17.0
+scikit-learn==1.5.2
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.9.2
+seaborn==0.13.2
+Pillow==10.4.0
+ipykernel
+notebook
+
+# TF-to-JS conversion (run once for export, not a core runtime dependency)
+# Install separately if needed: pip install tensorflowjs
+# Note: tensorflowjs has no Windows wheels for Python 3.12
+
+# SavedModel export also requires Python 3.10 or 3.11
+# On Python 3.12 + TF 2.17 (Windows), use best_model.keras as the primary artifact
