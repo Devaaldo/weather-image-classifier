@@ -3,9 +3,6 @@
 Multi-class weather image classification using MobileNetV2 transfer learning.
 Classifies images into four weather categories: **Cloudy, Rain, Shine, Sunrise**.
 
-**Author:** Akbar Pradana  
-**Dicoding ID:** akbarprdna
-
 ---
 
 ## Dataset
